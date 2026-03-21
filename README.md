@@ -1,7 +1,5 @@
-# Proyecto DevOps
-
-## Descripción
-Proyecto web estático para simular DevOps.
+## Proyecto DevOps
+## Giselle Gabriela Castillo Cázares
 
 ## Objetivo
 -Configurar Git en su equipo local
@@ -11,21 +9,28 @@ Proyecto web estático para simular DevOps.
 -Simular un flujo DevOps sin servicios en la nube
 -Documentar un proyecto de software
 
-## Estructura
-src/
-scripts/
-- index.html
-- styles.css
+## Estructura del proyecto
+El proyecto está organizado de la siguiente manera:
 
-## Ramas
-- main: versión principal
-- feature-update: cambios y mejoras
+mi-proyecto-devops/
+├── index.html        # Estructura principal de la página
+├── styles.css        # Estilos del proyecto
+├── README.md         # Documentación del proyecto
 
-## Flujo
-Uso de ramas y commits.
+##  Ramas del repositorio
 
-## Comandos
-git add, commit, push
+* **main**
+  Contiene la versión estable y final del proyecto.
 
-## Nombre
-Giselle Gabriela Castillo Cázares
+* **feature-update**
+  Rama utilizada para realizar mejoras y nuevas funcionalidades antes de integrarlas a la rama principal.
+
+
+## Flujo de trabajo 
+
+1. Creación del repositorio
+2. Desarrollo en rama principal (main)
+3. Creación de rama secundaria (feature-update)
+4. Implementación de cambios en la nueva rama
+5. Commits documentados
+6. Integración de cambios a la rama principal
